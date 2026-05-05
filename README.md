@@ -3,7 +3,7 @@
 Directory for React Components Hub
 ## 📑 Table of Contents
 
-- [UI Component Libraries (268)](#ui-component-libraries)
+- [UI Component Libraries (269)](#ui-component-libraries)
 - [Animation (53)](#animation)
 - [Data Visualization (68)](#data-visualization)
 - [Notifications (8)](#notifications)
@@ -42,7 +42,7 @@ Directory for React Components Hub
 - [SSR (10)](#ssr)
 - [Testing (7)](#testing)
 - [Tooltips & Popovers (3)](#tooltips--popovers)
-- [UI Components (3)](#ui-components)
+- [UI Components (4)](#ui-components)
 - [Utilities (40)](#utilities)
 - [Accessibility (2)](#accessibility)
 - [Autocomplete (3)](#autocomplete)
@@ -304,6 +304,7 @@ Primary use cases include theme configuration panels, design system tools, and b
 - [react-loading-overlay](https://github.com/derrickpelletier/react-loading-overlay) - Customizable loading overlay with spinner, transitions, and message support. Wrap components and toggle loading state with custom or default spinners. ([Read more](/details/react-loading-overlay.md)) `Loading` `Spinner` `Overlay`
 - [react-masonry-css](https://github.com/paulcollett/react-masonry-css) - Fast, dependency-free React masonry layout component powered by CSS. Creates Pinterest-style grid layouts with responsive breakpoints and minimal overhead. ([Read more](/details/react-masonry-css.md)) `Masonry` `Grid` `Layout`
 - [react-sticky-el](https://github.com/gm0t/react-sticky-el) - Sticky element component that applies fixed positioning when activated. Calculates position and width automatically for smooth sticky behavior without layout shifts. ([Read more](/details/react-sticky-el.md)) `Sticky` `Fixed` `Scroll`
+- [Reshaped](https://reshaped.so/) - Reshaped is a professionally crafted React component library and design system. They provide core components you would need in every project, focusing on accessibility, component composition and development experience. Reshaped was created by Dima Belyaev ([@blvdmitry](https://x.com/blvdmitry)), who honed his design systems knowledge at Booking.com and Shopify. ([Read more](/details/reshaped.md)) `Open Source` `Design System` `Accessibility`
 - [Schedule-X](https://schedule-x.dev/) - Modern event calendar component for React with multiple view types and extensive customization options. Built with customization in mind for flexible scheduling needs. ([Read more](/details/schedule-x.md)) `Calendar` `Scheduler` `Events`
 - [Semi Design](https://semi.design/) - A modern, comprehensive, flexible design system and React component library, featuring a wide range of components for enterprise applications. ([Read more](/details/semi-design.md)) `Design System` `Modern` `Enterprise`
 - [shadcn-ui](https://github.com/shadcn-ui/ui) - shadcn/ui is a collection of beautifully designed, accessible React components built with Radix UI primitives and Tailwind CSS that can be copied and pasted directly into projects. Rather than a traditional npm dependency, it works as a code registry where developers install and own the component code. Key features include: fully accessible components powered by Radix UI, customizable through Tailwind CSS utility classes, a robust theming system via CSS variables, and comprehensive component coverage for common UI patterns. Primary use cases are building modern web applications, dashboards, SaaS products, and design systems that need a polished, consistent UI. Compared to Material UI (which is heavier and more opinionated) or traditional component libraries, shadcn/ui gives developers full ownership of their component code with zero runtime dependencies and seamless integration into any React/Next.js project. ([Read more](/details/shadcn-ui.md)) `Open Source` `Tailwind CSS` `Radix Ui`
@@ -1272,6 +1273,7 @@ Primary use cases include financial dashboards, data analysis tools, ERP systems
 ## UI Components
 
 - [React Beautiful DnD](https://github.com/atlassian/react-beautiful-dnd) - Accessible drag-and-drop library for React with beautiful animations and physics. Provides accessible drag-and-drop functionality with support for keyboard navigation and accessibility features. ([Read more](/details/react-beautiful-dnd.md)) `Drag Drop` `Accessible` `Animation`
+- [Ant Design Button](https://ant.design/components/button) - Ant Design Button is a comprehensive UI component offering multiple types, shapes, sizes, and states for building interactive interfaces in React applications. It supports features like loading indicators, disabled states, ghost styling, block layout, icons, and flexible styling via classNames and styles. The component is part of the Ant Design library, a widely adopted open-source React UI framework. ([Read more](/details/ant-design-button.md)) `Ant Design` `React` `Open Source`
 - [React Testimonial Slider](https://github.com/hyrumpro/finnovo-components) - React Testimonial Slider is a lightweight, animated testimonial carousel component designed for displaying customer reviews, quotes, and user endorsements on marketing websites and landing pages. It features smooth sliding transitions, auto-play functionality, and responsive layouts that adapt to any screen size. Key features include auto-play with configurable intervals, touch/swipe support for mobile devices, customizable slide content with quote formatting, navigation dots and arrow controls, and CSS-based smooth transitions. Primary use cases include marketing landing pages, SaaS product pages, agency portfolios, and any website section needing to showcase customer testimonials. Compared to building a custom testimonial carousel from scratch, this component provides a drop-in solution with polished animations ready to deploy in minutes. ([Read more](/details/react-testimonial-slider.md)) `Open Source` `Testimonials` `Slider`
 - [react-contextmenu](https://github.com/vkbansal/react-contextmenu) - Context menu component for React with keyboard navigation and accessibility support. Displays custom menus on right-click with flexible positioning. ([Read more](/details/react-contextmenu.md)) `Context Menu` `Right Click` `Accessible`
 
